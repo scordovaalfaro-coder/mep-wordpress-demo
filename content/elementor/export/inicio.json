@@ -1,0 +1,749 @@
+{
+    "content": [
+        {
+            "id": "7a0a5e3a",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "hero wrap",
+                "_title": "Portada (hero wrap)",
+                "_element_id": "inicio"
+            },
+            "elements": [
+                {
+                    "id": "6a944627",
+                    "settings": {
+                        "title": "<span>Ingeniería</span> <span>que encaja</span>",
+                        "header_size": "h1",
+                        "_css_classes": "hero-title"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "548157c9",
+                    "settings": {
+                        "image": {
+                            "id": 23,
+                            "url": "http://127.0.0.1:8085/wp-content/uploads/2026/10/architecture-1081.jpg"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "hero-main"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "image",
+                    "elType": "widget"
+                },
+                {
+                    "id": "442ed3c6",
+                    "settings": {
+                        "image": {
+                            "id": 26,
+                            "url": "http://127.0.0.1:8085/wp-content/uploads/2026/10/architecture-618.jpg"
+                        },
+                        "image_size": "large",
+                        "_css_classes": "hero-detail"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "image",
+                    "elType": "widget"
+                },
+                {
+                    "id": "69444fb1",
+                    "settings": {
+                        "content_width": "full",
+                        "css_classes": "hero-intro",
+                        "_title": "Portada · texto y botón (hero-intro)"
+                    },
+                    "elements": [
+                        {
+                            "id": "34361552",
+                            "settings": {
+                                "editor": "<p>Instalaciones eléctricas, sanitarias, mecánicas y estructuras coordinadas desde una misma visión del proyecto.</p>"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "1eb33e4b",
+                            "settings": {
+                                "text": "Consultar proyecto <span class=\"arrow\" aria-hidden=\"true\">↗</span>",
+                                "link": {
+                                    "url": "#contacto",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                },
+                                "_css_classes": "mep-button"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "button",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "4900633e",
+                    "settings": {
+                        "editor": "<p>Sitio de práctica<br>Contenido de demostración</p><p><a href=\"#coordinacion\">Explorar las capas</a></p>",
+                        "_css_classes": "hero-note"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "11ed6c34",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "section wrap intro-grid",
+                "_title": "Nosotros (section wrap intro-grid)",
+                "_element_id": "nosotros"
+            },
+            "elements": [
+                {
+                    "id": "3b07f6ee",
+                    "settings": {
+                        "title": "Una disciplina<br>nunca trabaja sola",
+                        "header_size": "h2",
+                        "_css_classes": "reveal"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "725c27f",
+                    "settings": {
+                        "content_width": "full",
+                        "css_classes": "intro-copy",
+                        "_title": "Nosotros · texto (intro-copy)"
+                    },
+                    "elements": [
+                        {
+                            "id": "73547896",
+                            "settings": {
+                                "editor": "<p>Una canalización comparte espacio con una viga. Un equipo necesita alimentación y acceso para su mantenimiento.</p>",
+                                "_css_classes": "lead reveal"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "306795c8",
+                            "settings": {
+                                "editor": "<p>La coordinación reúne estas decisiones para que la edificación se entienda como un conjunto, desde las primeras ideas hasta la documentación de cada especialidad.</p>",
+                                "_css_classes": "reveal"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "3572a685",
+                            "settings": {
+                                "content_width": "full",
+                                "css_classes": "stats reveal",
+                                "_title": "Nosotros · cifras (stats)"
+                            },
+                            "elements": [
+                                {
+                                    "id": "68893789",
+                                    "settings": {
+                                        "starting_number": 4,
+                                        "ending_number": 4,
+                                        "title": "Disciplinas conectadas",
+                                        "duration": 900,
+                                        "thousand_separator": "",
+                                        "_css_classes": "mep-counter"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "counter",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "2d6ab131",
+                                    "settings": {
+                                        "starting_number": 6,
+                                        "ending_number": 6,
+                                        "title": "Casos conceptuales",
+                                        "duration": 900,
+                                        "thousand_separator": "",
+                                        "_css_classes": "mep-counter"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "counter",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "588cbe92",
+                                    "settings": {
+                                        "starting_number": 5,
+                                        "ending_number": 5,
+                                        "title": "Fichas de muestra",
+                                        "duration": 900,
+                                        "thousand_separator": "",
+                                        "_css_classes": "mep-counter"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "counter",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "14340066",
+                            "settings": {
+                                "editor": "<p>Cifras de demostración: describen el contenido de este sitio de práctica, no resultados de una empresa.</p>",
+                                "_css_classes": "stats-note"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "27c9db76",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "coordination",
+                "_title": "Plano de capas (coordination)",
+                "_element_id": "coordinacion"
+            },
+            "elements": [
+                {
+                    "id": "758dd490",
+                    "settings": {
+                        "content_width": "full",
+                        "css_classes": "wrap coordination-layout",
+                        "_title": "Plano de capas · columnas (wrap coordination-layout)"
+                    },
+                    "elements": [
+                        {
+                            "id": "5a800225",
+                            "settings": {
+                                "content_width": "full",
+                                "css_classes": "coordination-copy",
+                                "_title": "Plano de capas · texto y botones (coordination-copy)"
+                            },
+                            "elements": [
+                                {
+                                    "id": "7bd98535",
+                                    "settings": {
+                                        "title": "Un plano.<br>Cuatro miradas.",
+                                        "header_size": "h2",
+                                        "_css_classes": "reveal"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "7b9f9798",
+                                    "settings": {
+                                        "editor": "<p>Activa las disciplinas para explorar cómo comparten un mismo espacio.</p>",
+                                        "_css_classes": "reveal"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "ceb3173",
+                                    "settings": {
+                                        "shortcode": "[mep_layer_plan part=\"controls\"]",
+                                        "_css_classes": "plan-controls"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "shortcode",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "c5fb2f9",
+                            "settings": {
+                                "shortcode": "[mep_layer_plan part=\"plan\"]",
+                                "_css_classes": "plan-widget reveal"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "shortcode",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "ece1b40",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "section wrap",
+                "_title": "Disciplinas (section wrap)",
+                "_element_id": "servicios"
+            },
+            "elements": [
+                {
+                    "id": "50c8971f",
+                    "settings": {
+                        "content_width": "full",
+                        "css_classes": "section-heading",
+                        "_title": "Disciplinas · título (section-heading)"
+                    },
+                    "elements": [
+                        {
+                            "id": "2ebe79a6",
+                            "settings": {
+                                "title": "Decisiones conectadas",
+                                "header_size": "h2",
+                                "_css_classes": "reveal"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "9b538b6",
+                            "settings": {
+                                "editor": "<p>Cada especialidad tiene su alcance. El proyecto necesita que todas puedan conversar.</p>",
+                                "_css_classes": "reveal"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "5da75588",
+                    "settings": {
+                        "content_width": "full",
+                        "css_classes": "services",
+                        "_title": "Disciplinas · tarjetas (services)"
+                    },
+                    "elements": [
+                        {
+                            "id": "7008d016",
+                            "settings": {
+                                "content_width": "full",
+                                "css_classes": "service reveal",
+                                "_title": "Disciplina: Instalaciones eléctricas (service)"
+                            },
+                            "elements": [
+                                {
+                                    "id": "51acdcc7",
+                                    "settings": {
+                                        "title": "Instalaciones eléctricas",
+                                        "header_size": "h3"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "3cf0ccbc",
+                                    "settings": {
+                                        "editor": "<p>Organización de circuitos, tableros y canalizaciones en relación con los ambientes y las demás instalaciones.</p><ul><li>Distribución de energía</li><li>Recorridos y espacios técnicos</li><li>Documentación de la especialidad</li></ul>"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "688d660e",
+                            "settings": {
+                                "content_width": "full",
+                                "css_classes": "service reveal",
+                                "_title": "Disciplina: Instalaciones sanitarias (service)"
+                            },
+                            "elements": [
+                                {
+                                    "id": "7c762eac",
+                                    "settings": {
+                                        "title": "Instalaciones sanitarias",
+                                        "header_size": "h3"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "6caa5a28",
+                                    "settings": {
+                                        "editor": "<p>Coordinación de redes de agua y desagüe, montantes y recorridos dentro de la edificación.</p><ul><li>Redes y puntos de conexión</li><li>Compatibilización de recorridos</li><li>Organización de planos</li></ul>"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "7a847470",
+                            "settings": {
+                                "content_width": "full",
+                                "css_classes": "service reveal",
+                                "_title": "Disciplina: Instalaciones mecánicas (service)"
+                            },
+                            "elements": [
+                                {
+                                    "id": "32c1fad6",
+                                    "settings": {
+                                        "title": "Instalaciones mecánicas",
+                                        "header_size": "h3"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "185c8045",
+                                    "settings": {
+                                        "editor": "<p>Integración de ventilación, extracción y equipos con sus recorridos y espacios de acceso.</p><ul><li>Equipos y distribución</li><li>Ventilación y extracción</li><li>Espacios de mantenimiento</li></ul>"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "46cc2a15",
+                            "settings": {
+                                "content_width": "full",
+                                "css_classes": "service reveal",
+                                "_title": "Disciplina: Estructuras (service)"
+                            },
+                            "elements": [
+                                {
+                                    "id": "50c3ceeb",
+                                    "settings": {
+                                        "title": "Estructuras",
+                                        "header_size": "h3"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "53eaaaef",
+                                    "settings": {
+                                        "editor": "<p>Coordinación de elementos estructurales con los pasos y espacios que necesitan las instalaciones.</p><ul><li>Relación entre especialidades</li><li>Pasos y reservas de espacio</li><li>Lectura conjunta del proyecto</li></ul>"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "59599524",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "section wrap",
+                "_title": "Proyectos (section wrap)",
+                "_element_id": "proyectos"
+            },
+            "elements": [
+                {
+                    "id": "6c41b599",
+                    "settings": {
+                        "content_width": "full",
+                        "css_classes": "section-heading",
+                        "_title": "Proyectos · título (section-heading)"
+                    },
+                    "elements": [
+                        {
+                            "id": "3b5b110f",
+                            "settings": {
+                                "title": "Distintos espacios.<br>Un mismo conjunto.",
+                                "header_size": "h2",
+                                "_css_classes": "work-heading reveal"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "173fba38",
+                            "settings": {
+                                "editor": "<p>Seis casos conceptuales para explorar la coordinación. Las fotografías son referencias arquitectónicas.</p>",
+                                "_css_classes": "reveal"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "51fbac09",
+                    "settings": {
+                        "shortcode": "[mep_projects]"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "shortcode",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "4ceda2d",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "resources-band",
+                "_title": "Banda de utilitarios (resources-band)",
+                "_element_id": "recursos"
+            },
+            "elements": [
+                {
+                    "id": "5c82ddbe",
+                    "settings": {
+                        "image": {
+                            "id": 27,
+                            "url": "http://127.0.0.1:8085/wp-content/uploads/2026/10/architecture-954.jpg"
+                        },
+                        "image_size": "large",
+                        "_css_classes": "resources-photo"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "image",
+                    "elType": "widget"
+                },
+                {
+                    "id": "69455db7",
+                    "settings": {
+                        "content_width": "full",
+                        "css_classes": "resources-copy",
+                        "_title": "Banda de utilitarios · texto (resources-copy)"
+                    },
+                    "elements": [
+                        {
+                            "id": "5fbc4af4",
+                            "settings": {
+                                "title": "Orden desde<br>el primer plano",
+                                "header_size": "h2",
+                                "_css_classes": "reveal"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "443ffc03",
+                            "settings": {
+                                "editor": "<p>Capas, bloques y documentación: explora fichas de utilitarios para tareas repetitivas del dibujo técnico.</p>",
+                                "_css_classes": "reveal"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "10c5da79",
+                            "settings": {
+                                "text": "Explorar utilitarios",
+                                "link": {
+                                    "url": "/utilitarios/",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                },
+                                "_css_classes": "mep-button reveal"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "button",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "168e6383",
+                            "settings": {
+                                "editor": "<p>Fichas de muestra. No incluyen rutinas AutoLISP ejecutables.</p>",
+                                "_css_classes": "demo-note"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "63aa0db6",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "section wrap contact-grid",
+                "_title": "Contacto (section wrap contact-grid)",
+                "_element_id": "contacto"
+            },
+            "elements": [
+                {
+                    "id": "170693d8",
+                    "settings": {
+                        "content_width": "full",
+                        "css_classes": "contact-copy",
+                        "_title": "Contacto · texto y foto (contact-copy)"
+                    },
+                    "elements": [
+                        {
+                            "id": "195a23d1",
+                            "settings": {
+                                "title": "Hablemos de<br>tu proyecto",
+                                "header_size": "h2",
+                                "_css_classes": "reveal"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "5bb693c8",
+                            "settings": {
+                                "editor": "<p>Cuéntanos qué necesitas coordinar y qué disciplinas participan. Ese es el punto de partida.</p>",
+                                "_css_classes": "reveal"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "55fa504b",
+                            "settings": {
+                                "editor": "<p>Sitio de práctica: las consultas se guardan en este WordPress local y no llegan a una empresa real.</p>",
+                                "_css_classes": "demo-note"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "72d8a057",
+                            "settings": {
+                                "image": {
+                                    "id": 24,
+                                    "url": "http://127.0.0.1:8085/wp-content/uploads/2026/10/architecture-942.jpg"
+                                },
+                                "image_size": "large",
+                                "_css_classes": "contact-photo"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "4512acce",
+                    "settings": {
+                        "shortcode": "[mep_contact_form]",
+                        "_css_classes": "reveal"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "shortcode",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ],
+    "page_settings": {
+        "template": "default",
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "Inicio",
+    "type": "page"
+}

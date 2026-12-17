@@ -1,0 +1,138 @@
+{
+    "content": [
+        {
+            "id": "13ca35b5",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "catalog-hero wrap",
+                "_title": "Cabecera del catálogo (catalog-hero wrap)"
+            },
+            "elements": [
+                {
+                    "id": "7055ff38",
+                    "settings": {
+                        "content_width": "full",
+                        "css_classes": "catalog-hero__copy",
+                        "_title": "Cabecera del catálogo · texto (catalog-hero__copy)"
+                    },
+                    "elements": [
+                        {
+                            "id": "62592667",
+                            "settings": {
+                                "title": "Orden para<br>tus planos",
+                                "header_size": "h1"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "68eac3a",
+                            "settings": {
+                                "editor": "<p>Fichas de utilitarios para organizar la documentación y definir tareas repetitivas antes de automatizarlas.</p>"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "7fd3f985",
+                            "settings": {
+                                "editor": "<p>Catálogo de demostración. No incluye rutinas AutoLISP ejecutables.</p>",
+                                "_css_classes": "demo-note"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "11533e0b",
+                    "settings": {
+                        "image": {
+                            "id": 26,
+                            "url": "http://127.0.0.1:8085/wp-content/uploads/2026/10/architecture-618.jpg"
+                        },
+                        "image_size": "large",
+                        "_css_classes": "catalog-hero__image"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "image",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "2da9c91f",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "section wrap",
+                "_title": "Catálogo (section wrap)",
+                "_element_id": "catalogo"
+            },
+            "elements": [
+                {
+                    "id": "62ce2b8b",
+                    "settings": {
+                        "content_width": "full",
+                        "css_classes": "section-heading",
+                        "_title": "Catálogo · título (section-heading)"
+                    },
+                    "elements": [
+                        {
+                            "id": "4a9b72df",
+                            "settings": {
+                                "title": "Encuentra un recurso",
+                                "header_size": "h2"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "1bdffd49",
+                            "settings": {
+                                "editor": "<p>Fichas de muestra organizadas por disciplina. Descarga directa, sin registro.</p>"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "3be431e8",
+                    "settings": {
+                        "shortcode": "[mep_utilities]"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "shortcode",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ],
+    "page_settings": {
+        "template": "default",
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "Utilitarios",
+    "type": "page"
+}

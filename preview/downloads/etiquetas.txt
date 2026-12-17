@@ -1,0 +1,7 @@
+CONSULTORA MEP · DEMOSTRACIÓN
+
+Etiquetas de planos
+
+Un ejemplo para documentar identificadores de redes y elementos sanitarios.
+
+Este archivo es una ficha de muestra para probar una descarga directa. No incluye una rutina AutoLISP ejecutable ni cálculos de ingeniería. Compatibilidad pendiente de confirmar.

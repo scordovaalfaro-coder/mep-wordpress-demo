@@ -1,0 +1,11 @@
+======================================================================
+ARCHIVO DE DEMOSTRACIÓN INOFENSIVO - General - Estandarización de Capas CAD (DEMO)
+Entidad: Consultora MEP · Demo (Práctica de Desarrollo Local)
+======================================================================
+
+AVISO IMPORTANTE:
+Este paquete es únicamente un archivo de prueba inofensivo para verificar
+el flujo de descarga segura (GET /wp-json/mep/v1/download/{id}) en WordPress.
+- NO contiene rutinas AutoLISP reales del cliente.
+- NO realiza cálculos de ingeniería ni ha sido probado en AutoCAD.
+- Debe ser reemplazado por los paquetes reales del cliente antes de publicar.

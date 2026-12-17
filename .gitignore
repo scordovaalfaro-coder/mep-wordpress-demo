@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.runtime/
+backups/
+artifacts/
+wp-content/uploads/
+wp-content/cache/
+data/
+wp-content/upgrade/
+.DS_Store
+Thumbs.db
+*.log
+_descargas/

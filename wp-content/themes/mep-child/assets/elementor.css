@@ -1,0 +1,90 @@
+/*
+ * Elementor ↔ diseño MEP. Se carga después del CSS de Elementor y antes de site.css,
+ * solo cuando Elementor está activo. Las páginas se arman con contenedores y widgets gratuitos
+ * que llevan las clases del diseño (hero, intro-grid, services…); este archivo quita los valores
+ * por defecto de Elementor que compiten con site.css y adapta los envoltorios de los widgets.
+ *
+ * Solo toca los contenedores que llevan una clase del diseño. Un contenedor nuevo sin esas clases
+ * se comporta como en cualquier sitio Elementor (columna, relleno y separación por defecto).
+ * En los contenedores del diseño, la disposición (grid, columnas, separación) la fija site.css,
+ * así que los controles de Disposición del editor no la cambian, tampoco «Container Layout» = Grid
+ * (ver el final del archivo); el margen vertical de las secciones (.section) y el relleno lateral
+ * (.wrap) sí se pueden ajustar desde el editor.
+ */
+
+/* Contenedores del diseño: sin relleno ni separación por defecto. */
+.e-con:where(.hero,.hero-intro,.intro-grid,.intro-copy,.stats,.coordination,.coordination-layout,.coordination-copy,.section,.section-heading,.services,.service,.resources-band,.resources-copy,.contact-grid,.contact-copy,.catalog-hero,.catalog-hero__copy){--padding-top:0px;--padding-right:0px;--padding-bottom:0px;--padding-left:0px;--gap:0px 0px;--row-gap:0px;--column-gap:0px}
+/* Los que en el diseño estático son bloques (site.css les pone grid o flex donde hace falta). */
+.e-con:where(.hero-intro,.intro-copy,.coordination,.coordination-copy,.section,.service,.resources-copy,.contact-copy,.catalog-hero__copy){display:block}
+/* Título y texto lado a lado, sin el salto de línea que Elementor fuerza hasta 767 px. */
+:where(.elementor) .e-con.section-heading{--flex-direction:row;--flex-wrap:nowrap}
+/* Como en el diseño: el texto conserva su ancho (máx. 34ch) y el título cede espacio. */
+.section-heading>.elementor-widget{min-width:auto}
+.section-heading>.elementor-widget-text-editor{flex-shrink:0}
+.elementor>.e-con.wrap{max-width:1720px}
+
+/* Margen de las secciones y relleno lateral: valen los del diseño salvo que el editor los cambie. */
+.e-con.section{--margin-top:var(--space);--margin-bottom:var(--space)}
+.elementor .e-con.section{margin-block:var(--margin-top) var(--margin-bottom)}
+.e-con.wrap{--padding-left:var(--gutter);--padding-right:var(--gutter)}
+.elementor .e-con.wrap{padding-inline:var(--padding-left) var(--padding-right)}
+
+/* Widgets: la tipografía y los enlaces son los del tema. */
+:where(.elementor) .elementor-heading-title{line-height:1.04}
+:where(.elementor) h3.elementor-heading-title{line-height:1.2}
+:where(.elementor) .elementor-widget-image img{vertical-align:top}
+.hero-main img,.hero-detail img,.resources-photo img,.contact-photo img,.catalog-hero__image img{display:block}
+.elementor a:not(.button,.elementor-button){text-decoration:underline .08em}
+
+/* Botón (widget Botón con la clase mep-button) = .button del tema. */
+.mep-button .elementor-button{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:var(--white);padding:16px 24px;min-height:52px;border:0;border-radius:0;font-weight:600;text-decoration:none;font-size:1rem;line-height:1.25;transition:transform 160ms var(--ease),background-color 160ms,color 160ms}
+.mep-button .elementor-button:visited,.mep-button .elementor-button:focus{color:var(--white)}
+.mep-button .elementor-button-text{display:inline-flex;align-items:center;gap:22px}
+.mep-button .elementor-button:active{transform:scale(.97)}
+@media(hover:hover) and (pointer:fine){.mep-button .elementor-button:hover{background:#064cad;color:#fff}}
+
+/* Contador (widget Contador con la clase mep-counter) = .stat-value / .stat-label.
+   El widget pone el título antes del número en el HTML y los invierte con column-reverse. */
+.mep-counter .elementor-counter .elementor-counter-number-wrapper{flex:none;display:block;font-size:var(--head);font-weight:400;letter-spacing:-.04em;line-height:1.1;text-align:start}
+.mep-counter .elementor-counter .elementor-counter-title{flex:none;justify-content:flex-start;font-size:var(--small);line-height:inherit;margin-top:10px}
+
+/* Portada: el título y las fotos son envoltorios de widget dentro de la retícula. */
+.hero>.hero-title{grid-column:1/10;grid-row:1;position:relative;z-index:1}
+.hero-note>.elementor-widget-container{display:contents}
+/* Solo en el editor: el Editor de texto envuelve los párrafos en .elementor-text-editor. */
+.hero-note .elementor-text-editor{display:contents}
+.hero-note p:last-child{align-self:end}
+.hero-main,.hero-detail,.resources-photo,.contact-photo{overflow:hidden}
+.contact-photo img,.resources-photo img{width:100%;height:100%;object-fit:cover}
+
+/* Textos que en el diseño estático son <p> hijos directos. */
+.coordination-copy .elementor-widget p{margin-top:24px;color:#d8e5ef}
+.work-heading .elementor-heading-title{max-width:16ch}
+.contact-copy .demo-note p{margin-top:0}
+.resources-copy .demo-note{margin-top:22px}
+.catalog-hero .demo-note p{font-size:var(--small)}
+
+@media(max-width:1050px){.hero>.hero-title{grid-column:1/11}}
+@media(max-width:760px){
+.hero>.hero-title{grid-column:1/7;grid-row:1}
+.hero-note p:last-child{align-self:start}
+.coordination-copy .elementor-widget p{margin-top:20px;max-width:45ch}
+.mep-counter .elementor-counter .elementor-counter-title{font-size:.8125rem}
+}
+@media(max-width:380px){.mep-counter .elementor-counter .elementor-counter-number-wrapper{font-size:2rem}}
+
+/* «Container Layout» = Grid en un contenedor del diseño: la regla .e-con.e-grid de Elementor (0,2,0)
+   pondría sus 3 columnas por encima de site.css (0,1,0). Estas reglas (0,3,0) devuelven la retícula
+   del diseño. Las columnas repiten las de site.css, con sus puntos de corte: mantenerlas iguales. */
+.e-con.e-grid:is(.hero,.intro-grid,.stats,.coordination-layout,.services,.resources-band,.contact-grid,.catalog-hero){grid-template-rows:none;grid-auto-flow:row;align-content:normal;justify-content:normal;justify-items:normal;align-items:normal}
+.e-con.e-grid.hero{grid-template-columns:repeat(12,minmax(0,1fr))}
+.e-con.e-grid.intro-grid{grid-template-columns:1fr 1fr;align-items:start}
+.e-con.e-grid.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.e-con.e-grid.coordination-layout{grid-template-columns:4fr 7fr;align-items:start}
+.e-con.e-grid.services{grid-template-columns:repeat(4,minmax(0,1fr))}
+.e-con.e-grid.resources-band{grid-template-columns:1fr 1fr}
+.e-con.e-grid.contact-grid{grid-template-columns:5fr 6fr}
+.e-con.e-grid.catalog-hero{grid-template-columns:7fr 4fr;align-items:end}
+@media(max-width:1050px){.e-con.e-grid.services{grid-template-columns:1fr 1fr}.e-con.e-grid.coordination-layout{grid-template-columns:1fr 1.4fr}}
+@media(max-width:760px){.e-con.e-grid.hero{grid-template-columns:repeat(6,minmax(0,1fr))}.e-con.e-grid:is(.intro-grid,.coordination-layout,.resources-band,.contact-grid,.catalog-hero){grid-template-columns:1fr}}
+@media(max-width:380px){.e-con.e-grid.services{grid-template-columns:1fr}}

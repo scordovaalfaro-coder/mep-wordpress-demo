@@ -1,0 +1,7 @@
+CONSULTORA MEP · DEMOSTRACIÓN
+
+Exportación de listados
+
+Una ficha de referencia para definir qué información conviene listar y revisar.
+
+Este archivo es una ficha de muestra para probar una descarga directa. No incluye una rutina AutoLISP ejecutable ni cálculos de ingeniería. Compatibilidad pendiente de confirmar.

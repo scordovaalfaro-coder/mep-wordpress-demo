@@ -1,0 +1,14 @@
+{
+  "name": "mep-local-interface",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Interfaz MEP y tema hijo; WordPress y persistencia se integran por separado.",
+  "type": "module",
+  "scripts": {
+    "build:preview": "node preview/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "test": "node --test tests/ui/core.test.mjs tests/ui/preview-http.test.mjs",
+    "check": "node --check wp-content/themes/mep-child/assets/app.js"
+  },
+  "engines": { "node": ">=22" }
+}

@@ -1,0 +1,102 @@
+name: mep-local
+
+services:
+  db:
+    image: mariadb:11.4.5
+    restart: unless-stopped
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    environment:
+      MARIADB_DATABASE: ${MEP_DB_NAME:-mep_wordpress}
+      MARIADB_USER: ${MEP_DB_USER:-mep_user}
+      MARIADB_PASSWORD: ${MEP_DB_PASSWORD:-mep_local_pass_dev}
+      MARIADB_ROOT_PASSWORD: ${MEP_DB_ROOT_PASSWORD:-mep_local_root_dev}
+    volumes:
+      - db_data:/var/lib/mysql
+    # Seguridad: NO se publica el puerto 3306 al host ni a la red local.
+    networks:
+      - mep_net
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  mailpit:
+    image: axllent/mailpit:v1.22.3
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${MEP_MAILPIT_UI_PORT:-8025}:8025"
+    environment:
+      MP_MAX_MESSAGES: 500
+      MP_SMTP_AUTH_ACCEPT_ANY: 1
+      MP_SMTP_AUTH_ALLOW_INSECURE: 1
+    networks:
+      - mep_net
+
+  wordpress:
+    image: wordpress:6.7.2-php8.3-apache
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+      mailpit:
+        condition: service_started
+    ports:
+      - "127.0.0.1:${MEP_WP_PORT:-8085}:80"
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_NAME: ${MEP_DB_NAME:-mep_wordpress}
+      WORDPRESS_DB_USER: ${MEP_DB_USER:-mep_user}
+      WORDPRESS_DB_PASSWORD: ${MEP_DB_PASSWORD:-mep_local_pass_dev}
+      WORDPRESS_DEBUG: 1
+      MEP_ENV: local
+      MEP_MAIL_MODE: ${MEP_MAIL_MODE:-local}
+      MEP_SMTP_HOST: ${MEP_SMTP_HOST:-mailpit}
+      MEP_SMTP_PORT: ${MEP_SMTP_PORT:-1025}
+      MEP_BREVO_API_KEY: ${MEP_BREVO_API_KEY:-}
+      MEP_BREVO_SENDER_EMAIL: ${MEP_BREVO_SENDER_EMAIL:-no-reply@consultora-mep.demo.local}
+      MEP_BREVO_SENDER_NAME: ${MEP_BREVO_SENDER_NAME:-Consultora MEP · Demo}
+      MEP_BREVO_NOTIFY_EMAIL: ${MEP_BREVO_NOTIFY_EMAIL:-admin@consultora-mep.demo.local}
+      MEP_BREVO_LIST_ID: ${MEP_BREVO_LIST_ID:-0}
+    volumes:
+      - wp_data:/var/www/html
+      - ./infra/php.ini:/usr/local/etc/php/conf.d/mep-custom.ini:ro
+      - ./wp-content/plugins/mep-core:/var/www/html/wp-content/plugins/mep-core
+      - ./tests:/var/www/html/tests:ro
+    networks:
+      - mep_net
+
+  wpcli:
+    image: wordpress:cli-2.11.0-php8.3
+    depends_on:
+      wordpress:
+        condition: service_started
+    user: "33:33"
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_NAME: ${MEP_DB_NAME:-mep_wordpress}
+      WORDPRESS_DB_USER: ${MEP_DB_USER:-mep_user}
+      WORDPRESS_DB_PASSWORD: ${MEP_DB_PASSWORD:-mep_local_pass_dev}
+      MEP_ENV: local
+      MEP_MAIL_MODE: ${MEP_MAIL_MODE:-local}
+      MEP_SMTP_HOST: ${MEP_SMTP_HOST:-mailpit}
+      MEP_SMTP_PORT: ${MEP_SMTP_PORT:-1025}
+    volumes:
+      - wp_data:/var/www/html
+      - ./wp-content/plugins/mep-core:/var/www/html/wp-content/plugins/mep-core
+      - ./tests:/var/www/html/tests:ro
+      - ./backups:/backups
+    networks:
+      - mep_net
+    profiles:
+      - tools
+
+volumes:
+  db_data:
+  wp_data:
+
+networks:
+  mep_net:
+    driver: bridge

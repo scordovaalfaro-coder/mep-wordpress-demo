@@ -1,0 +1,7 @@
+CONSULTORA MEP · DEMOSTRACIÓN
+
+Capas por disciplina
+
+Una ficha para organizar nombres de capas y separar la documentación eléctrica.
+
+Este archivo es una ficha de muestra para probar una descarga directa. No incluye una rutina AutoLISP ejecutable ni cálculos de ingeniería. Compatibilidad pendiente de confirmar.
